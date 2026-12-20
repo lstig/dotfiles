@@ -6,3 +6,5 @@ __scratch/
 
 HANDOFF.md
 **/.claude/settings.local.json
+
+**/.claude/.cc-writes/
