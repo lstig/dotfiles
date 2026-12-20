@@ -25,7 +25,7 @@ yt-dl () {
     "--concurrent-fragments" "5"
     "--merge-output-format" "mkv"
     "--throttled-rate" "100K"
-    "--cookies-from-browser" "vivaldi"
+    "--cookies-from-browser" "brave"
   )
 
   # add cookies if the file exists
