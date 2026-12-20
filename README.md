@@ -19,6 +19,7 @@ dotfiles/
 ├── docs/         # repo-wide docs (ADRs under docs/adr/)
 ├── agents/       # Stow package: AI coding-agent customizations
 ├── direnv/       # Stow package: direnv config (~/.config/direnv/)
+├── emacs/        # Stow package: Emacs config (~/.config/emacs/)
 ├── forgejo-cli/  # Stow package: forgejo-cli config (~/.config/forgejo-cli/)
 ├── git/          # Stow package: git config, signing, per-forge identities
 ├── nvim/         # Stow package: Neovim config
