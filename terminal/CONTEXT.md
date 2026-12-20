@@ -1,6 +1,6 @@
 # terminal package
 
-Stow package for terminal tooling (Ghostty + Starship). Installs under
+Stow package for terminal tooling (Ghostty + Rex + Starship). Installs under
 `~/.config/`.
 
 ## Structure
@@ -9,5 +9,7 @@ Stow package for terminal tooling (Ghostty + Starship). Installs under
 .config/
 ├── ghostty/
 │   └── config        # Ghostty terminal configuration
+├── rex/
+│   └── init.lua      # Rex multiplexer configuration
 └── starship.toml     # Starship prompt configuration
 ```

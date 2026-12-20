@@ -22,7 +22,7 @@ dotfiles/
 ├── emacs/        # Stow package: Emacs config (~/.config/emacs/)
 ├── forgejo-cli/  # Stow package: forgejo-cli config (~/.config/forgejo-cli/)
 ├── git/          # Stow package: git config, signing, per-forge identities
-├── terminal/     # Stow package: Ghostty + Starship config
+├── terminal/     # Stow package: Ghostty + Rex + Starship config
 ├── yt-dlp/       # Stow package: yt-dlp config + plugins (~/.config/yt-dlp/)
 └── zsh/          # Stow package: zsh config (XDG-based, modular conf.d/)
 ```
