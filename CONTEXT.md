@@ -36,7 +36,7 @@ _Avoid_: Custom skill, own skill, locally-authored skill
 ### Stow layout
 
 **Stow package**:
-A top-level directory in this repo (e.g. `agents/`, `git/`, `nvim/`, `terminal/`, `zsh/`) whose contents mirror a path layout under `$HOME` and are installed as symlinks by `stow`.
+A top-level directory in this repo (e.g. `agents/`, `git/`, `emacs/`, `terminal/`, `zsh/`) whose contents mirror a path layout under `$HOME` and are installed as symlinks by `stow`.
 _Avoid_: Package (ambiguous with npm/brew/pip), module, bundle
 
 **Stowed file**:

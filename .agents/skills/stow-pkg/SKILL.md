@@ -1,6 +1,6 @@
 ---
 name: stow-pkg
-description: Scaffold a new GNU Stow package in the dotfiles repo. Use when the user wants to add a new tool or config set (e.g., git, nvim, ssh) as a stow-managed dotfiles package.
+description: Scaffold a new GNU Stow package in the dotfiles repo. Use when the user wants to add a new tool or config set (e.g., git, emacs, ssh) as a stow-managed dotfiles package.
 ---
 
 # stow-pkg
@@ -14,13 +14,13 @@ Each top-level directory is a stow package. Its contents mirror `$HOME`. For exa
 ```
 git/
 └── .gitconfig          → ~/.gitconfig
-nvim/
-└── .config/nvim/       → ~/.config/nvim/
+emacs/
+└── .config/emacs/      → ~/.config/emacs/
 ```
 
 ## Steps
 
-1. **Determine the package name and files** — ask the user if not provided. Common names: `git`, `nvim`, `ssh`, `tmux`, `starship`.
+1. **Determine the package name and files** — ask the user if not provided. Common names: `git`, `emacs`, `ssh`, `tmux`, `starship`.
 
 2. **Create the directory tree** inside the repo (resolve the repo root with `git rev-parse --show-toplevel`):
    ```bash

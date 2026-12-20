@@ -1,6 +1,5 @@
 # Custom aliases
 alias ls='ls -laGFh'
-alias vim='nvim'
 
 # System utility aliases
 alias showFiles='defaults write com.apple.finder AppleShowAllFiles YES; killall Finder /System/Library/CoreServices/Finder.app'
