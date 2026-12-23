@@ -1,7 +1,7 @@
 ## Atuin client config. Full reference: https://docs.atuin.sh/configuration/config/
 
 # skim is the newer fuzzy matcher; default is "fuzzy".
-search_mode = "skim"
+search_mode = "daemon-fuzzy"
 
 # Small popup instead of full-screen TUI. inline_height = 10 leaves room for
 # the search bar and help/version row, landing on ~5-10 visible result rows.
